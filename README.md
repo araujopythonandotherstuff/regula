@@ -4,6 +4,8 @@
 
 It abstracts away some of the complexities of Tkinter's layout managers (like `grid` and `pack`), offering a streamlined, declarative way to build GUIs.
 
+Note: this repository is forked, but I am the creator of the original creator's account, superprogrammer22-modules.
+
 ## ✨ Features
 
 * **Simplified Widget Creation:** One function call for common widgets (`Label`, `Button`, `Entry`, `Frame`, etc.).
